@@ -1,0 +1,77 @@
+commit b3c4ecac6e437325a9256251e0a471c440e02af1
+Merge: f256102 4769597
+Author: avatarmario <77302205+avatarmario@users.noreply.github.com>
+Date:   Fri Feb 13 11:11:20 2026 -0800
+
+    Merge pull request #3 from avatarmario/shary-update-index
+    
+    Added shary's section to group index
+
+commit 47695979ef38f5cb1529ecefde1f489a5663fe82
+Author: Shary <srazo11@calstatela.edu>
+Date:   Fri Feb 13 10:59:03 2026 -0800
+
+    Added shary's section to group index
+
+commit f256102f1ec653b83155c2796544143deb5ea7ca
+Merge: f37cdce a75e3b4
+Author: avatarmario <77302205+avatarmario@users.noreply.github.com>
+Date:   Thu Feb 12 23:47:30 2026 -0800
+
+    Merge pull request #2 from avatarmario/feature-about-me
+    
+    added information about me to index.html
+
+commit a75e3b44bf26e62acb0173436aa1d5adba7c7ba7
+Merge: d88327b f37cdce
+Author: avatarmario <77302205+avatarmario@users.noreply.github.com>
+Date:   Thu Feb 12 23:43:28 2026 -0800
+
+    Merge branch 'main' into feature-about-me
+
+commit d88327b51d4fbfe97f2dbe899ad2bbaf4da5f26f
+Author: avatarmario <tapiamariomx@gmail.com>
+Date:   Thu Feb 12 23:21:20 2026 -0800
+
+    Update index.html
+    
+    Added stuff about me to file(Part 2)
+
+commit 36c86bac45225f2b53c6591729ec566171f0536d
+Author: JValenzuela1 <Jakeval64@gmail.com>
+Date:   Wed Feb 5 22:24:59 2025 -0800
+
+    Setup index for groupmate
+
+commit f37cdce66bf3ee5c7835db43eb69434768c73a72
+Author: JValenzuela1 <Jakeval64@gmail.com>
+Date:   Wed Feb 5 22:05:30 2025 -0800
+
+    Replicate assignment-1 index
+
+commit 2221a861bb75db029ce6f7e543f814dcb97ff69c
+Merge: 7790057 bad1d21
+Author: JValenzuela1 <74166160+JValenzuela1@users.noreply.github.com>
+Date:   Wed Feb 5 22:03:43 2025 -0800
+
+    Merge pull request #1 from JValenzuela1/feature-about-me
+    
+    Feature about me
+
+commit bad1d210982c13dbedbb9b72b3fd92018d5d575d
+Author: JValenzuela1 <Jakeval64@gmail.com>
+Date:   Wed Feb 5 21:42:13 2025 -0800
+
+     Please enter the commit message for your changes. Lines starting
+
+commit 740ccd1c7908abf4acc3e9edc878b083730fc3ea
+Author: JValenzuela1 <Jakeval64@gmail.com>
+Date:   Wed Feb 5 21:36:03 2025 -0800
+
+    Adding an index template for students
+
+commit 779005737de5c4a1d440e0674921a65a60db04ac
+Author: JValenzuela1 <Jakeval64@gmail.com>
+Date:   Wed Feb 5 21:15:47 2025 -0800
+
+    first commit
